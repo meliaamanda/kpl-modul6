@@ -43,7 +43,9 @@ namespace modul6_103082400039
         {
             Console.WriteLine($"User: {Username}");
 
-            for (int i = 0; i < uploadedVideos.Count; i++)
+            int max = Math.Min(8, uploadedVideos.Count);
+
+            for (int i = 0; i < max; i++)
             {
                 Console.WriteLine($"Video {i + 1} judul: {uploadedVideos[i].GetTitle()}");
             }
